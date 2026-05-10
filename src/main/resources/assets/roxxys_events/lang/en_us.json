@@ -1,0 +1,13 @@
+{
+  "itemGroup.roxxys_events": "Example Mod Tab",
+  "block.roxxys_events.example_block": "Example Block",
+  "item.roxxys_events.example_item": "Example Item",
+
+  "roxxys_events.configuration.title": "Roxxy's Events Configs",
+  "roxxys_events.configuration.section.roxxys_events.common.toml": "Roxxy's Events Configs",
+  "roxxys_events.configuration.section.roxxys_events.common.toml.title": "Roxxy's Events Configs",
+  "roxxys_events.configuration.items": "Item List",
+  "roxxys_events.configuration.logDirtBlock": "Log Dirt Block",
+  "roxxys_events.configuration.magicNumberIntroduction": "Magic Number Text",
+  "roxxys_events.configuration.magicNumber": "Magic Number"
+}
